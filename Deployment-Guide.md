@@ -9,7 +9,7 @@
  - Required permissions to create SharePoint Lists and store data
  - Bookings app enabled for your Microsoft Teams instance
  - A Copy of e-Prescription App (Github Link)
- - Valid Email Account (Service Account)
+ - Valid email account (Service Account)
 
 
 ## Step 1. Enable the Bookings app for your Microsoft Teams instance
@@ -19,22 +19,28 @@
 
 2. Search for Bookings, and add it
 
-	![Booking App](/Wiki/images/BookingApp.png)
+	[[/images/BookingApp.PNG|Booking app]]
+
 3.  would be prompted to provide credentials when you select the CTA, **Get started**
-	![Get started](/Wiki/images/GetStarted.png)
+
+	[[/images/GetStarted.PNG|Get Started]]
+
 4. Choose either **New booking calendar** or **Existing booking calendar**
-	![New booking](/Wiki/images/NewBookingCalender.png)
+
+	[[/images/NewBookingCalender.PNG|New calendar booking]]
 	
 	**a.** If you choose _Existing business_, search for your organization or department name, hit **Enter** and choose the exact match and note down the hospital mail id.
-		![Existing booking](/Wiki/images/ExistingBookingCalender.png)
+
+		[[/images/ExistingBookingCalender.PNG|Existing booking]]
 		
     **b.** If you choose _New business_, fill out the form. Keep in mind that the information that you enter will appear in appointment emails that get sent to the patients
-	    ![BookingForm](/Wiki/images/BookingCalenderForm.png)
+
+	    [[/images/BookingCalenderForm.PNG|Booking form]]
 
 5. After filling the form, click on **Save**
 
 6. Follow the prompts for the initial setup. Once done, you’ll land on the Schedule tab and a new mail id will be created. Note down that hospital mail id.
-	![Hospital mail ID](/Wiki/images/HospitalMailId.png)
+	[[/images/HospitalMailId.PNG|Hospital maid]]
 
 To switch between the booking calendars, or to setup a new one. Expand the dropdown inverted caret next to your business name
 
@@ -45,11 +51,12 @@ To switch between the booking calendars, or to setup a new one. Expand the dropd
 
 2. Fill out the relevant information
 	
-	![Appointment](/Wiki/images/Appointment.png)
+	[[/images/Appointment.PNG|Appointment]]
 
 3. Add optional reminders. Different messages can be sent to staff and attendees
 	
-	![Email reminder](/Wiki/images/EmailReminder.png)
+	[[/images/EmailReminder.PNG|Email reminder]]
+
 4. Click on **Send** in the upper left-hand side of the screen, and you’re all set!
 
 - The Exchange mailbox must be in Exchange Online. On-premises Exchange Server mailboxes are not supported.
@@ -66,20 +73,20 @@ Please ignore steps 1-7 below if you already have a team of admins and continue 
  2. Click on the **Teams** tab in the left-hand side menu
  3. Click on **Join or Create Team**, then select **Create team**
  
-	 ![Create team](/Wiki/images/CreateNewTeam.png)
+	 [[/images/CreateNewTeam.PNG|Create new team]]
  
  4. Click on the option that reads **Build your team from scratch**, the select **Private** – doing so will create a private team in your Microsoft Teams instance
  5. Provide your Team name and description as appropriate to your business, then click **Next**
  6. You will be presented with a screen to add members to the newly created team in the previous step. Add the required members
 
-	![Add member](/Wiki/images/AddMemberInTeams.png)
+	[[/images/AddMemberInTeams.PNG|Add members in Team]]
 
  7. You should be taken to the General channel of the newly created team – if this happens, it is a confirmation that you successfully created a new team 
  8. Next to the team name, click on the ellipses (“…”) and select “Get link to team”
  9. Click on “Copy” to copy the link to clipboard
  10. Get the groupID query string value as shown below: 
 
-		![Get group ID](/Wiki/images/GetGroupIdFromTeams.png)
+		[[/images/GetGroupIdFromTeams.PNG|Get group id]]
  11. Note 1- Note down the groupId  as it will be used in further steps
 
 
@@ -110,13 +117,13 @@ Please ignore steps 1-7 below if you already have a team of admins and continue 
 
 	**a.** If connections are already available click on any 		of them and Save it and select Import.
 	
-	![Import package](/Wiki/images/ImportPackage.png)
+	[[/images/ImportPackage.PNG|Import package]]
 
-	**b.**  If connections are not available, click on +Create new button, A new window will open.Now click on Add connection at the top.  
+	**b.**  If connections are not available, click on +Create new button, A new window will open. Now click on Add connection at the top.  
 List of connections will be opened. Now click on add icon in the SharePoint row.
  Then click on create and sign in .
 	 
-	 ![SharePoint](/Wiki/images/Sharepoint.png)
+	 [[/images/Sharepoint.PNG|SharePoint]]
 	 
 	**c.** Now connection will be added and you can Navigate to previous flow tab and follow step 4.3.a
  4. Once the flow is successfully imported. Click on Open flow.
@@ -124,7 +131,7 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 	![Open flow](/Wiki/images/OpenFlow.png)
  5. Click on Test Icon in the right top corner. And then select I’ll perform the trigger action. Click on Save&Test. You will then get a Popup to enter the TeamSharePoint URL , Enter the EPrescription Team Site Url) (Note 2 ) . Then click on Run Flow, Now click on done.
 
-	![Test flow](/Wiki/images/TestFlow.png)
+	[[/images/TestFlow.PNG|Test flow]]
  6.  Once the flow is successful, You will get the below screen.
 	
 		![Flow run success](/Wiki/images/FlowRunSuccess.png)
@@ -138,9 +145,10 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 	**b.** Patients
 
 	**c.** HospitalDetails
+
  8. Navigate to EPrescription Site using (Note 2). Click on the Site Contents in the left hand side.
 	
-	![Site content](/Wiki/images/SiteContent.png)
+	[[/images/SiteContent.png|Site content]]
  9. Navigate to the **Patients** list
 
 	**a.** Click on the settings icon at the top right-hand corner
@@ -151,7 +159,7 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 
 	**d.** Give below permissions at the Item-level
 
-	![Legal Permission](/Wiki/images/LegalPermission.png)
+	[[/images/LegalPermission.PNG|Legal permissions]]
  10. Navigate to the “Documents” folder. Upload the 'Doctor Prescription' file from package. Also, Create a new folder to save all the prescriptions(Note 4– Copy the path to the folder) 
  11. If age and gender needs to be included in Prescription
 		- Open the Templates folder in given package, Upload the "Doctor Prescription with Age and Gender" file.
@@ -163,7 +171,7 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
  12. Upload the hospital logo. Please note that the file extension must be either .PNG or .JPG!(A sample is also provided in the package, you can also upload it)
  13. Navigate to Doctors list, Click on RegistrationNumber column>column settings>Edit
 	
-		![Doctor list](/Wiki/images/DoctorList.png)
+		[[/images/DoctorList.PNG|Doctor list]]
 	
 Edit column popup will open, Click on more options and enable Enforce Unique Values options and click on save. 
 
@@ -174,7 +182,7 @@ Edit column popup will open, Click on more options and enable Enforce Unique Val
  1. Navigate to the Power Apps platform (https://make.powerapps.com/)	
  2. Click on **Apps** in the left side pane and click on **Import canvas app.**
  3. Import the **e-PrescriptionAdmin.zip** from package.
-	![Import admin package](/Wiki/images/ImportAdminPackage.png)
+	[[/images/ImportAdminPackage.PNG|Import package]]
 			
 4. You will be automatically redirected to the details page
 5. In the package details page, click on **Select during import** for SharePoint connection in **import setup** column
@@ -197,8 +205,8 @@ Edit column popup will open, Click on more options and enable Enforce Unique Val
 1. Click on **Open app** link when the zip package is successfully imported. You will be redirected to the PowerApps portal
 2. Click on **Open** menu at the left side of the screen -> **PowerApps** -> **ePrescriptionAdmin/ePrescriptionDoctor** app which you have imported
 3. The app will request your permission to use all the listed data connections
- 4. Once the app opens,**Only for the ePrescriptionAdmin App** - Click on 2nd icon in left hand pane and select App.Then change the highlighted part Team group id (Note 1).  
-	![Group ID](/Wiki/images/GroupId.png)
+ 4. Once the app opens,**Only for the ePrescriptionAdmin App** - Click on 2nd icon in left hand pane and select App. Then change the highlighted part Team group id (Note 1).  
+	[[/images/GroupId.png|Group id]]
 5. In the horizontal menu, click on **View** and select **Data sources**
  6. Delete existing **Doctors, Patients and **HospitalDetails** SharePoint connections
 7. Search for SharePoint and select it
@@ -247,7 +255,7 @@ Note : Here the item id is 1 as only one record will be added to HospitalDetails
 
 **b.** As the above step, change the Hospital Mail id in Generate Prescripton Flow also.
 
-**c.** In Get FileContent - Change the site address to the new SharePoint site which has been created in Step 3(Note 2- ePrescription sharepoint site URL) and change the file identifier to uploaded logo file path.
+**c.** In Get FileContent - Change the site address to the new SharePoint site which has been created in Step 3(Note 2- ePrescription SharePoint site URL) and change the file identifier to uploaded logo file path.
 
 **d.** For Create File Choose the Eprescription site Address, select the folder path that you have created in Step 3.10(the folder path where you want to save the PDF and Word document files for the E-Prescriptions)  
 		![Create file](/Wiki/images/CreateFile.png)
@@ -276,17 +284,17 @@ In the left panel, click on Documents, Create a new Folder as Archival Prescript
 	- Click on the Recurrence, Click on edit, select show advanced option.
 	- Based on the requirement you can change the timezone and time for which the data can be shifted.
 	
-    ![Archival Data](/Wiki/images/Recurrence.png)
+    [[/images/Recurrence.png|Recurrence]]
 
-	![Archival Data](/Wiki/images/ArchivalData.png)
-
-
-	![Archival Data](/Wiki/images/ArchivalCreateFile.png)
+	[[/images/ArchivalData.png|Archive data]]
 
 
-	![Archival Data](/Wiki/images/ArchivalDeleteItem.png)
+	[[/images/ArchivalCreateFile.png|Create archive file]]
 
-Change the destination Site name to Archival Site Url,
+
+	[[/images/ArchivalDeleteItem.png|Archive delete item]]
+
+Change the destination Site name to Archival Site URL,
 
 select Destination folder to Archival Prescriptions Folder path.
 
