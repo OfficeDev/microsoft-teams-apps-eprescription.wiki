@@ -1,4 +1,5 @@
 ## Managing user expectations
+
 1.	Power Platform has been used to build the E-Prescriptions App; Power Automate is used for application workflow and SharePoint is used to store data in List.
     Office 365 User connectors, Office365Outlook connectors, Bookings App, Azure AD Connector
 2.	Item level permissions is handled by SharePoint security and ownership and read permission. 
@@ -10,26 +11,27 @@ Archival Instructions
     - Click on the Recurrence, Click on edit, select show advanced option.
     - Based on the requirement you can change the time zone and time for which the data can be shifted.
 
-        ![Archival Data](/Wiki/images/Recurrence.png)
 
-        ![Archival Data](/Wiki/images/ArchivalData.png)
+        [[/images/Recurrence.PNG|Recurrence]]
 
-        ![Archival Data](/Wiki/images/ArchivalCreateFile.png)
+        [[/images/ArchivalData.PNG| Archive data]]
 
-        ![Archival Data](/Wiki/images/ArchivalDeleteItem.png)
+        [[/images/ArchivalCreateFile.PNG| Archive create file]]
+
+        [[/images/ArchivalDeleteItem.PNG| Archive delete item]]
 
     - Change the destination Site name to Archival Site URL,
 
     - Select Destination folder to Archival Prescriptions Folder path.
 
-    - The path looks like this Shareddocuments/Archival EPrescriptions
+    - The path looks like this SharedDocuments/Archival EPrescriptions
 
-        ![Archival Data](/Wiki/images/ArchivalCopyfile.png)
+        [[/images/ArchivalCopyfile.PNG| Archive copy file]]
 
 5.	Extraction of the patient record is available from the archive location to be exported into a csv (comma separated file ) to be imported in other hospital records systems.
     - Go to the SharePoint location where the data has been archived and click on documents and select "Export to excel" to extract the data to excel and save the file in csv format
 
-        ![Data Extract](/Wiki/images/DataExtract.png)
+        [[/images/DataExtract.PNG| Data extract]]
 
 6.	SP lists are used to store data; Patients List, Doctors List, Hospital List.
 Archival Site (with a mirror of patients list that also stores the prescriptions)
