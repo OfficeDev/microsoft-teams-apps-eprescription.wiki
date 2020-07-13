@@ -1,5 +1,3 @@
-﻿# Deployment Guide
-
 ## Prerequisites
 
  - Microsoft 365 license (minimum E3,E5)
@@ -14,7 +12,7 @@
  - Valid Email Account (Service Account)
 
 
-**Step 1. Enable the Bookings app for your Microsoft Teams instance**
+## Step 1. Enable the Bookings app for your Microsoft Teams instance
 
 - Set up a booking calendar for a business
 1. Go to the apps store button on the left-hand side of the Teams app
@@ -41,7 +39,7 @@
 To switch between the booking calendars, or to setup a new one. Expand the dropdown inverted caret next to your business name
 
 
-**Step 2: Schedule a booking in the Teams Bookings app**
+## Step 2: Schedule a booking in the Teams Bookings app
 
 1. Go to your booking calendar and select **New Booking** at the top of the screen. You can also browse staff member schedules and click on any available name
 
@@ -60,7 +58,7 @@ To switch between the booking calendars, or to setup a new one. Expand the dropd
 
 - To enable this setting, go to Microsoft 365 admin center > Settings > Settings, then select Bookings.
 
-**Step 3. Create an E-Prescriptions admin/security group in Microsoft Teams**
+## Step 3. Create an E-Prescriptions admin/security group in Microsoft Teams
 
 Please ignore steps 1-7 below if you already have a team of admins and continue from step 8. Otherwise, please follow the steps below:
 
@@ -85,7 +83,7 @@ Please ignore steps 1-7 below if you already have a team of admins and continue 
  11. Note 1- Note down the groupId  as it will be used in further steps
 
 
-**Step 4: Create the SharePoint list**
+## Step 4: Create the SharePoint list
 	
 
  1. Create a **Team site** in SharePoint  
@@ -107,21 +105,21 @@ Please ignore steps 1-7 below if you already have a team of admins and continue 
 
  2. Sign in to Power Automate [Click Here](https://flow.microsoft.com/en-us/). Select **My Flows** in the left panel, click on Import, Upload **Create SharePoint Lists.zip** from the package provided. Once imported, click on “Edit”.
 
-	![Create sahrepoint list](/Wiki/images/CreateSharepointList.png)
+	![Create SharePoint list](/Wiki/images/CreateSharepointList.png)
  3. Import package page will open. In relates resources column ,Click on select during import.
 
 	**a.** If connections are already available click on any 		of them and Save it and select Import.
 	
-	![Impoer package](/Wiki/images/ImportPackage.png)
+	![Import package](/Wiki/images/ImportPackage.png)
 
 	**b.**  If connections are not available, click on +Create new button, A new window will open.Now click on Add connection at the top.  
 List of connections will be opened. Now click on add icon in the SharePoint row.
  Then click on create and sign in .
 	 
-	 ![Sharepoint](/Wiki/images/Sharepoint.png)
+	 ![SharePoint](/Wiki/images/Sharepoint.png)
 	 
 	**c.** Now connection will be added and you can Navigate to previous flow tab and follow step 4.3.a
- 4. Once the flow is succesfully imported. Click on Open flow.
+ 4. Once the flow is successfully imported. Click on Open flow.
 
 	![Open flow](/Wiki/images/OpenFlow.png)
  5. Click on Test Icon in the right top corner. And then select I’ll perform the trigger action. Click on Save&Test. You will then get a Popup to enter the TeamSharePoint URL , Enter the EPrescription Team Site Url) (Note 2 ) . Then click on Run Flow, Now click on done.
@@ -170,7 +168,7 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 Edit column popup will open, Click on more options and enable Enforce Unique Values options and click on save. 
 
 
-**Step 5: Import package in Power Apps for Admin and Doctor using the zip file**
+## Step 5: Import package in Power Apps for Admin and Doctor using the zip file
 	 
 
  1. Navigate to the Power Apps platform (https://make.powerapps.com/)	
@@ -195,7 +193,7 @@ Edit column popup will open, Click on more options and enable Enforce Unique Val
 
 
 
-**Step 6: Edit Data source**
+## Step 6: Edit Data source
 1. Click on **Open app** link when the zip package is successfully imported. You will be redirected to the PowerApps portal
 2. Click on **Open** menu at the left side of the screen -> **PowerApps** -> **ePrescriptionAdmin/ePrescriptionDoctor** app which you have imported
 3. The app will request your permission to use all the listed data connections
@@ -230,7 +228,7 @@ When you select Visible , false will come in right bar. Change it to true.
 
 12. Follow step 4 and step 5 above, for importing the doctor package "e-Prescription Doctor.zip"
 
-**Step 7: Edit Flow Data Source**
+## Step 7: Edit Flow Data Source
 1. Open Power Automate (https://flow.microsoft.com/en-us/)
 
 2. Click on MyFlows in left panel. Select the flow **GetBookingAppointment** connected to Power Apps. click on **Edit icon.**  
@@ -298,7 +296,7 @@ The path looks like this Shareddocuments/Archival EPrescriptions
 ![Archival Data](/Wiki/images/ArchivalCopyfile.png)
 
 
-**Step 8: Set up permissions for the hospital email account**
+## Step 8: Set up permissions for the hospital email account
 
 Set up below permissions for the doctors to send the e-prescriptions email using the hospital email account:
 
@@ -314,7 +312,7 @@ Set up below permissions for the doctors to send the e-prescriptions email using
 
 6. Select **Save**
 
-**Step 9: Share Power App**
+## Step 9: Share Power App
 
 The admin would need to share the app to all individuals who will be using the app (this includes the admins and doctors).
 
@@ -326,7 +324,7 @@ The admin would need to share the app to all individuals who will be using the a
 
 4. Enter the users with whom you want to share the app with, and click on **Share**
 
-**Step 10: Adding E-Prescriptions Power App to Microsoft Teams**
+## Step 10: Adding E-Prescriptions Power App to Microsoft Teams
 
 1. Navigate to Power Apps (https://make.powerapps.com/)
 
@@ -344,7 +342,7 @@ The admin would need to share the app to all individuals who will be using the a
 
 8. You should see the app
 
-**Step 11: Publish The Booking page :**
+## Step 11: Publish The Booking page :
 
 Now to share the bookings page with patients :
 
@@ -354,13 +352,13 @@ Now to share the bookings page with patients :
 
 3. You will be able to see the appointment type , Click on the row.
 
-4. Go to Custom Fields Coloumn, Select Modify
+4. Go to Custom Fields Column, Select Modify
 
 5. Click on the Required checkbox beside Phone Number, Click on Ok
 
 6. If you want to change Appointment type name or Description Change it and click on Save.
 
-7. Once the details are saved, Now Click on the Booking Page in left panel,Click on Save and Publish
+7. Once the details are saved, Now Click on the Booking Page in left panel, Click on Save and Publish
 
 8. Once published, Booking page status will become published
 
