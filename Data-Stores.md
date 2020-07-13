@@ -1,6 +1,3 @@
-
-# Data Stores
-
 The app uses the following data stores:
 
 ## SharePoint Lists
