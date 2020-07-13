@@ -22,11 +22,11 @@ This solution supports 3 personas: Admin, Doctor and Patient, and 5 Power Automa
     Appoints made using the bookings app is transferred to the doctor's outlook calendar. This workflow transfers the appointment outlook calendar to the  SharePoint list named Patients list.
     This flow also generates the prescription and emails it to the patient
 
-    ![Solution-Overview](/Wiki/images/DoctorFlow.png)
+    [[/images/DoctorFlow.PNG|Doctor flow]]
 
 
 - **Admin Flow**
 
     This flow allows admins to add and update company details; add,  update, and delete the doctor's registration number. It also renders a list view or all the registered doctors.
     
-    ![Solution-Overview](/Wiki/images/AdminFlow.png)
+    [[/images/AdminFlow.PNG|Admin flow]]
