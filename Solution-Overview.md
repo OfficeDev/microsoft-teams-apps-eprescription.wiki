@@ -1,6 +1,3 @@
-
-# Solution Overview
-
 E-Prescriptions app is created using Power Platform and also leverages the Bookings app, for the patients to book an appointment with the doctor at a desired date and time. The doctor's team acknowledges the appointment, conducts the consultation and generates an e-Prescription that is delivered to the patient’s email specified by the patient during the booking of the appointment. 
 
 The admin can configure and update 
