@@ -112,7 +112,8 @@ Please ignore steps 1-7 below if you already have a team of admins and continue 
 
  2. Sign in to Power Automate [Click Here](https://flow.microsoft.com/en-us/). Select **My Flows** in the left panel, click on Import, Upload **Create SharePoint Lists.zip** from the package provided. Once imported, click on “Edit”.
 
-	![Create SharePoint list](/Wiki/images/CreateSharepointList.png)
+	[[/images/CreateSharepointList.PNG|Create SharePoint list]]
+
  3. Import package page will open. In relates resources column ,Click on select during import.
 
 	**a.** If connections are already available click on any 		of them and Save it and select Import.
@@ -128,13 +129,14 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 	**c.** Now connection will be added and you can Navigate to previous flow tab and follow step 4.3.a
  4. Once the flow is successfully imported. Click on Open flow.
 
-	![Open flow](/Wiki/images/OpenFlow.png)
+	[[/images/OpenFlow.PNG|Open flow]]
+
  5. Click on Test Icon in the right top corner. And then select I’ll perform the trigger action. Click on Save&Test. You will then get a Popup to enter the TeamSharePoint URL , Enter the EPrescription Team Site Url) (Note 2 ) . Then click on Run Flow, Now click on done.
 
 	[[/images/TestFlow.PNG|Test flow]]
  6.  Once the flow is successful, You will get the below screen.
 	
-		![Flow run success](/Wiki/images/FlowRunSuccess.png)
+		[[/images/FlowRunSuccess.PNG|Flow run success screen]]
 	
 		Click on Edit option, and follow point 5 with Archival EPrescription Site URL (Note 3)
 
@@ -148,7 +150,7 @@ List of connections will be opened. Now click on add icon in the SharePoint row.
 
  8. Navigate to EPrescription Site using (Note 2). Click on the Site Contents in the left hand side.
 	
-	[[/images/SiteContent.png|Site content]]
+	[[/images/SiteContent.PNG|Site content]]
  9. Navigate to the **Patients** list
 
 	**a.** Click on the settings icon at the top right-hand corner
@@ -206,7 +208,7 @@ Edit column popup will open, Click on more options and enable Enforce Unique Val
 2. Click on **Open** menu at the left side of the screen -> **PowerApps** -> **ePrescriptionAdmin/ePrescriptionDoctor** app which you have imported
 3. The app will request your permission to use all the listed data connections
  4. Once the app opens,**Only for the ePrescriptionAdmin App** - Click on 2nd icon in left hand pane and select App. Then change the highlighted part Team group id (Note 1).  
-	[[/images/GroupId.png|Group id]]
+	[[/images/GroupId.PNG|Group id]]
 5. In the horizontal menu, click on **View** and select **Data sources**
  6. Delete existing **Doctors, Patients and **HospitalDetails** SharePoint connections
 7. Search for SharePoint and select it
@@ -230,7 +232,7 @@ When you select Visible , false will come in right bar. Change it to true.
 
 	- Follow above step  for crdGender ,lblPreviewGender, lblPreviewAge
 
-	![Visible Age](/Wiki/images/VisibleAge.png)
+	[[/images/VisibleAge.PNG|Visible age]]
 
 11. Publish the app by selecting **Save** on the file menu (on the left edge), and then select **Publish**
 
@@ -241,7 +243,7 @@ When you select Visible , false will come in right bar. Change it to true.
 
 2. Click on MyFlows in left panel. Select the flow **GetBookingAppointment** connected to Power Apps. click on **Edit icon.**  
 Now paste the hospital mail id that you have generated using Bookings app in step 2, save the flow.  
-	![Edit flow](/Wiki/images/EditFlow.png)
+	[[images/EditFlow.PNG|Edit flow]]
 3. Click On **My Flows**, click on import package, Select **Generate E-Prescriptions.zip** package from Flows folder.
 
   In the first step , select note-2 site url, select List as patients.
@@ -258,10 +260,10 @@ Note : Here the item id is 1 as only one record will be added to HospitalDetails
 **c.** In Get FileContent - Change the site address to the new SharePoint site which has been created in Step 3(Note 2- ePrescription SharePoint site URL) and change the file identifier to uploaded logo file path.
 
 **d.** For Create File Choose the Eprescription site Address, select the folder path that you have created in Step 3.10(the folder path where you want to save the PDF and Word document files for the E-Prescriptions)  
-		![Create file](/Wiki/images/CreateFile.png)
+		[[/images/CreateFile.PNG|Create file]]
 
 **e.** Select EPrescription site and Patients list in get attachment content in Apply to each field at the last step. Click on save. 
-    ![Apply to each](/Wiki/images/ApplyToEach.png)
+    [[/images/ApplyToEach.PNG|Apply to each]]
 
 4. Now click on My Flows and  
 Select the flow named **GetPatient**, and click on **Edit**
@@ -269,7 +271,7 @@ Select the flow named **GetPatient**, and click on **Edit**
 **a.** Change the site address to the new SharePoint site which has been created in Step 4
 
 **b.** Now select **Patients** as the list name which you have created in Step 4,click on Save. 
-		![Get Items](/Wiki/images/GetItems.png)
+		[[/images/GetItems.PNG|Get items]]
 
 5. Now click on MyFlows, open View Prescription Flow.
 Click on the step 2 in the flow, change site URL to Note 2 URL, replace only SavePdf with the folder name that you have created to save all prescriptions.
@@ -284,15 +286,15 @@ In the left panel, click on Documents, Create a new Folder as Archival Prescript
 	- Click on the Recurrence, Click on edit, select show advanced option.
 	- Based on the requirement you can change the timezone and time for which the data can be shifted.
 	
-    [[/images/Recurrence.png|Recurrence]]
+    [[/images/Recurrence.PNG|Recurrence]]
 
-	[[/images/ArchivalData.png|Archive data]]
-
-
-	[[/images/ArchivalCreateFile.png|Create archive file]]
+	[[/images/ArchivalData.PNG|Archive data]]
 
 
-	[[/images/ArchivalDeleteItem.png|Archive delete item]]
+	[[/images/ArchivalCreateFile.PNG|Create archive file]]
+
+
+	[[/images/ArchivalDeleteItem.PNG|Archive delete item]]
 
 Change the destination Site name to Archival Site URL,
 
@@ -301,7 +303,7 @@ select Destination folder to Archival Prescriptions Folder path.
 The path looks like this Shareddocuments/Archival EPrescriptions
 
 
-![Archival Data](/Wiki/images/ArchivalCopyfile.png)
+[[/images/ArchivalCopyfile.PNG|Archive copy]]
 
 
 ## Step 8: Set up permissions for the hospital email account
