@@ -31,11 +31,11 @@
 	
 	**a.** If you choose _Existing business_, search for your organization or department name, hit **Enter** and choose the exact match and note down the hospital mail id.
 
-		[[/images/ExistingBookingCalender.PNG|Existing booking]]
+	[[/images/ExistingBookingCalender.PNG|Existing booking]]
 		
     **b.** If you choose _New business_, fill out the form. Keep in mind that the information that you enter will appear in appointment emails that get sent to the patients
 
-	    [[/images/BookingCalenderForm.PNG|Booking form]]
+	[[/images/BookingCalenderForm.PNG|Booking form]]
 
 5. After filling the form, click on **Save**
 
